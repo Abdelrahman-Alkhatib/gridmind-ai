@@ -1,0 +1,46 @@
+{
+ "practice": {
+  "hackathon": {
+   "reports": 40,
+   "exact": 15,
+   "within_one_level": 32,
+   "urgent_reports": 19,
+   "urgent_missed": 16,
+   "missed_but_flagged_for_reading": 0,
+   "calm_reports": 21,
+   "false_urgent": 1
+  },
+  "now": {
+   "reports": 40,
+   "exact": 39,
+   "within_one_level": 40,
+   "urgent_reports": 19,
+   "urgent_missed": 0,
+   "missed_but_flagged_for_reading": 0,
+   "calm_reports": 21,
+   "false_urgent": 0
+  }
+ },
+ "unseen": {
+  "hackathon": {
+   "reports": 30,
+   "exact": 7,
+   "within_one_level": 23,
+   "urgent_reports": 14,
+   "urgent_missed": 14,
+   "missed_but_flagged_for_reading": 0,
+   "calm_reports": 16,
+   "false_urgent": 0
+  },
+  "now": {
+   "reports": 30,
+   "exact": 19,
+   "within_one_level": 25,
+   "urgent_reports": 14,
+   "urgent_missed": 5,
+   "missed_but_flagged_for_reading": 2,
+   "calm_reports": 16,
+   "false_urgent": 2
+  }
+ }
+}

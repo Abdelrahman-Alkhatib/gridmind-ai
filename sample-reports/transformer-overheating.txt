@@ -1,0 +1,1 @@
+Transformer T-42 overheating due to abnormal voltage fluctuations. Cooling fans are producing unusual noise and oil temperature is rising during peak demand. Operator noticed repeated alarms and recommends urgent inspection before load increases.
